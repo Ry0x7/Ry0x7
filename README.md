@@ -17,4 +17,4 @@ I'm a software developer based in Cagayan de Oro, Philippines. I build desktop u
 
 ## Links
 
-[Portfolio](https://ry0x7.dev/) · [LinkedIn](https://linkedin.com/in/ry0x7) · [Email](mailto:roxy0x7@proton.me) · [Ko-fi](https://ko-fi.com/ry0x7)
+ [Email](mailto:roxy0x7@proton.me) · [Ko-fi](https://ko-fi.com/ry0x7)
